@@ -558,11 +558,7 @@ const guests = {
     displayName: "Siomara Gonzalez & Refugio Gomez",
     allowedGuests: 2,
     invitedGuests: ["Siomara Gonzalez", "Refugio Gomez"],
-    status: 1,
-    confirmedGuests: [
-      { name: "Siomara Gonzalez", meal: "Carnivore" },
-      { name: "Refugio Gomez", meal: "Carnivore" }
-    ]
+    status: 2
   },
 
   "ainara-gonzalez": {
@@ -579,12 +575,7 @@ const guests = {
     displayName: "Roberto & Yunuen Gonzalez",
     allowedGuests: 3,
     invitedGuests: ["Roberto Gonzalez", "Yunuen Gonzalez", "Atziari Gonzalez"],
-    status: 1,
-    confirmedGuests: [
-      { name: "Roberto Gonzalez", meal: "Carnivore" },
-      { name: "Yunuen Gonzalez", meal: "Carnivore" },
-      { name: "Atziari Gonzalez", meal: "Carnivore" }
-    ]
+    status: 2
   },
 
   "ariadna-stamatiades": {
@@ -1131,13 +1122,13 @@ const guests = {
     displayName: "Olivia Sutter",
     allowedGuests: 1,
     invitedGuests: ["Olivia Sutter"],
-    status: 0
+    status: 2
   },
    "josie-sutter": {
     displayName: "Josie Sutter",
     allowedGuests: 1,
     invitedGuests: ["Josie Sutter"],
-    status: 0
+    status: 2
   },
    "rebeca-lee": {
     displayName: "Rebeca & Austin Lee",
@@ -1199,7 +1190,7 @@ const guests = {
     displayName: "Michael Sutter",
     allowedGuests: 1,
     invitedGuests: ["Michael Sutter"],
-    status: 0
+    status: 2
   }
 
 };
