@@ -395,7 +395,8 @@ const guests = {
     invitedGuests: ["Blake Buttles"],
     status: 1,
     confirmedGuests: [
-      { name: "Blake Buttles", meal: "Carnivore" }
+      { name: "Blake Buttles", meal: "Carnivore" },
+      { name: "Melany Molina", meal: "Carnivore" }
     ]
   },
 
