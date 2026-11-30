@@ -642,8 +642,7 @@ const guests = {
     invitedGuests: ["Valeria Saraiba", "Santiago Villar"],
     status: 1,
     confirmedGuests: [
-      { name: "Valeria Saraiba", meal: "Carnivore" },
-      { name: "Santiago Villar", meal: "Carnivore" }
+      { name: "Valeria Saraiba", meal: "Carnivore" }
     ]
   },
 
