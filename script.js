@@ -943,7 +943,7 @@ const guests = {
   },
 
   "alex-szabo": {
-    displayName: "Aex & Dina Szabo",
+    displayName: "Alex & Dina Szabo",
     allowedGuests: 2,
     invitedGuests: ["Alex Szabo", "Dina Szabo"],
     status: 1,
