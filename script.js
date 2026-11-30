@@ -1079,14 +1079,17 @@ const guests = {
     invitedGuests: ["Mateo Ruiz"],
     status: 1,
     confirmedGuests: [
-      { name: "Mateo Ruiz", meal: "Carnivore" },
+      { name: "Mateo Ruiz", meal: "Carnivore" }
     ]
   },
   "maria-velazquez": {
     displayName: "Maria Velazquez",
     allowedGuests: 1,
     invitedGuests: ["Maria Velazquez"],
-    status: 0
+    status: 1,
+    confirmedGuests: [
+      { name: "Maria Velazquez", meal: "Carnivore" }
+    ]
   },
   "nick-melugin": {
     displayName: "Nicholas & Emma Melugin",
@@ -1134,7 +1137,11 @@ const guests = {
     displayName: "Rebeca & Austin Lee",
     allowedGuests: 2,
     invitedGuests: ["Rebeca Lee", "Austin Lee"],
-    status: 0
+    status: 1,
+    confirmedGuests: [
+      { name: "Rebeca Lee", meal: "Carnivore" },
+      { name: "Austin Lee", meal: "Carnivore" }
+    ]
   },
    "sara-ortiz": {
     displayName: "Sara & Samuel Ortiz",
@@ -1155,7 +1162,7 @@ const guests = {
     status: 1,
     confirmedGuests: [
       { name: "Carmen Iturbe", meal: "Carnivore" },
-      { name: "Jose Antonio", meal: "Carnivore" }
+      { name: "Jose Antonio Herrera", meal: "Carnivore" }
     ]
 
   },
