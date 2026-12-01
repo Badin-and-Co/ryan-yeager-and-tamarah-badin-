@@ -80,7 +80,7 @@ const guests = {
     status: 1,
     confirmedGuests: [
       { name: "Will Kelly", meal: "Carnivore" },
-      { name: "Stefani Kelly", meal: "Carnivore" }
+      { name: "Stefani Kelly", meal: "Gluten Free" }
     ]
   },
 
@@ -643,7 +643,7 @@ const guests = {
     invitedGuests: ["Valeria Saraiba", "Santiago Villar"],
     status: 1,
     confirmedGuests: [
-      { name: "Valeria Saraiba", meal: "Carnivore" }
+      { name: "Valeria Saraiba", meal: "Gluten Free" }
     ]
   },
 
@@ -713,13 +713,13 @@ const guests = {
   },
 
   "ricardo-diaz": {
-    displayName: "Ricardo & Mafer Diaz",
+    displayName: "Ricardo & Maria Fernanda  Butron",
     allowedGuests: 2,
-    invitedGuests: ["Ricardo Diaz", "Mafer Diaz"],
+    invitedGuests: ["Ricardo Butron", "Maria Fernanda Butron"],
     status: 1,
     confirmedGuests: [
-      { name: "Ricardo Diaz", meal: "Carnivore" },
-      { name: "Mafer Diaz", meal: "Carnivore" }
+      { name: "Ricardo Butron", meal: "Carnivore" },
+      { name: "Maria Fernanda Butron", meal: "Carnivore" }
     ]
   },
 
