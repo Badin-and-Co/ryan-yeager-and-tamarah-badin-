@@ -308,8 +308,7 @@ const guests = {
     invitedGuests: ["Nasta Said", "Pablo Said"],
     status: 1,
     confirmedGuests: [
-      { name: "Nasta Said", meal: "Carnivore" },
-      { name: "Pablo Said", meal: "Carnivore" }
+      { name: "Nasta Said", meal: "Carnivore" }
     ]
   },
 
